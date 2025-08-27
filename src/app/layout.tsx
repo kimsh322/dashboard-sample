@@ -1,8 +1,8 @@
 import type { Metadata } from 'next';
 
+import { AppSidebar } from '@/components/sidebar/AppSidebar';
 import { SidebarInset } from '@/components/ui/sidebar';
 import { RootProvider } from '@/providers';
-import { AppSidebar } from '@/sidebar/AppSidebar';
 
 import './globals.css';
 

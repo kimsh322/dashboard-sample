@@ -12,10 +12,10 @@ import {
   SidebarMenuItem,
   SidebarRail,
 } from '@/components/ui/sidebar';
-import { NavMain } from '@/sidebar/NavMain';
-import { NavUser } from '@/sidebar/NavUser';
 
 import { MENU } from './menu';
+import { NavMain } from './NavMain';
+import { NavUser } from './NavUser';
 
 export function AppSidebar({ ...props }: React.ComponentProps<typeof Sidebar>) {
   const user = {
