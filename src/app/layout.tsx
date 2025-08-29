@@ -7,8 +7,8 @@ import { RootProvider } from '@/providers';
 import './globals.css';
 
 export const metadata: Metadata = {
-  title: 'Dister',
-  description: 'Dister 3.0',
+  title: 'dashboard',
+  description: 'dashboard',
 };
 
 export default function RootLayout({

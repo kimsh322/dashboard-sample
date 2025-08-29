@@ -28,7 +28,7 @@ const ThemeProviderContext = createContext<ThemeProviderState>(initialState);
 export function ThemeProvider({
   children,
   defaultTheme = 'system',
-  storageKey = 'dister-ui-theme',
+  storageKey = 'ui-theme',
   attribute = 'class',
   enableSystem = true,
   disableTransitionOnChange = false,

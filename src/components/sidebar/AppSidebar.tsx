@@ -1,6 +1,5 @@
 'use client';
 
-import Image from 'next/image';
 import * as React from 'react';
 
 import {
@@ -19,8 +18,8 @@ import { NavUser } from './NavUser';
 
 export function AppSidebar({ ...props }: React.ComponentProps<typeof Sidebar>) {
   const user = {
-    name: '에이베러 개발자',
-    email: 'test@a-better.co.kr',
+    name: '유저이름',
+    email: 'test@test.com',
     avatar: '/vercel.svg',
   };
 
@@ -31,14 +30,15 @@ export function AppSidebar({ ...props }: React.ComponentProps<typeof Sidebar>) {
           <SidebarMenuItem>
             <div className="flex items-center pt-2 p-4">
               <div className="w-2/3">
-                <Image
-                  src="/logo_dister.png"
+                <div>로고</div>
+                {/* <Image
+                  src="/file.svg"
                   alt="Dister Logo"
                   width={120}
                   height={40}
                   priority
                   style={{ width: '100%', height: 'auto' }}
-                />
+                /> */}
               </div>
             </div>
           </SidebarMenuItem>
