@@ -45,7 +45,7 @@ export function AppSidebar({ ...props }: React.ComponentProps<typeof Sidebar>) {
         </SidebarMenu>
       </SidebarHeader>
       <SidebarContent>
-        <NavMain items={MENU} />
+        <NavMain menus={MENU} />
         {/* 드롭다운 없는 메뉴 */}
         {/* <NavProjects projects={MENU.projects} /> */}
       </SidebarContent>
